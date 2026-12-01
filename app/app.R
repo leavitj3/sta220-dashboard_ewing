@@ -18,7 +18,7 @@ acs <- read_csv("data/data.csv")
 ui <- fluidPage(
 
   titlePanel("Jobs Available in Monmouth County Subdivisions"),
-  p("For college graduates focusing on quantitative analysis jobs in Monomuth County"),
+  p("For college graduates focusing on quantitative analysis jobs in Monmouth County"),
   p("The decision: Help college graduates focusing on quantitative analysis and wanting to work in Monmouth County find where to look for jobs"),
 
   selectInput(inputId = "pick", label = "Pick one:", choices = c("choice 1", "choice 2")),
