@@ -27,7 +27,7 @@ ui <- fluidPage(
   plotOutput(outputId = "fig_1"),
   p("This figure shows the total quantitative research occupations available in each subdivision of Monmouth County. Each bar represents one subdivision."),
   
-  h3("This dashboard cannot tell you about other math-related jobs not related to quantitative research in Monmouth County."),
+  h3("This dashboard cannot tell you whether or not there are open jobs there."),
   p("My data is limited because it is from three years ago and may be a bit outdated.")
 
 )
