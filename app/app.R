@@ -48,7 +48,7 @@ server <- function(input, output) {
         y = "Subdivision",
         caption = "Source: American Community Survey, 2023"
       )
-
+    
   })
 
 
