@@ -25,7 +25,7 @@ ui <- fluidPage(
 
   h3("Figure 1. Total quantitative research occupations available in Monmouth County"),
   plotOutput(outputId = "fig_1"),
-  p("This figure shows the total quantitative research occupations available in each subdivision of Monmouth County. Each bar represents one subdivision."),
+  p("This figure shows the total quantitative research occupations available in each subdivision of Monmouth County. Each bar represents one subdivision. The average number of total occupations is 2,452, and the median number of total occupations is 1,302."),
   
   h3("This dashboard cannot tell you whether or not there are open jobs in the subdivisions."),
   p("My data is limited because it is from three years ago and may be a bit outdated.")
