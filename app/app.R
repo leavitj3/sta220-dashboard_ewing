@@ -39,8 +39,9 @@ server <- function(input, output) {
   output$fig_1 <- renderPlot({
 
     library(ggplot2)
-    ggplot(acs, aes(x = TOTAL, y = ...1)) +
+    ggplot(acs, aes(x = TOTAL, y = ...1, fill=...1=="Middletown township")) +
       geom_col() +
+      scale_fill_manual(values=c("TRUE"="firebrick", "FALSE"="gray75"), guide = "none") +
       labs(
         title = "Middletown township has the highest total occupations",
         subtitle = "Each bar shows one subdivision in Monmouth County",
