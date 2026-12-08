@@ -21,7 +21,7 @@ ui <- fluidPage(
   p("For college graduates focusing on quantitative analysis jobs in Monmouth County"),
   p("The decision: Help college graduates focusing on quantitative analysis and wanting to work in Monmouth County find where to look for jobs"),
 
-  selectInput(inputId = "pick", label = "Pick one:", choices = c("choice 1", "choice 2")),
+  selectInput(inputId = "pick", label = "Pick one:", choices = acs$...1),
 
   h3("Figure 1. Total quantitative research occupations available in Monmouth County"),
   plotOutput(outputId = "fig_1"),
@@ -39,10 +39,10 @@ server <- function(input, output) {
   output$fig_1 <- renderPlot({
 
     library(ggplot2)
-    ggplot(acs, aes(x = TOTAL, y = ...1, fill=...1=="Middletown township")) +
+    ggplot(acs, aes(x = TOTAL, y = ...1, fill=...1==input$pick)) +
       geom_col() +
       geom_vline(xintercept = mean(acs$TOTAL)) +
-      scale_fill_manual(values=c("TRUE"="firebrick", "FALSE"="gray75"), guide = "none") +
+      scale_fill_manual(values=c("TRUE"="firebrick", "FALSE"="gray75")) +
       labs(
         title = "Middletown township has the highest total occupations",
         subtitle = "Each bar shows one subdivision in Monmouth County",
